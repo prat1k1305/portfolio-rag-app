@@ -1,0 +1,30 @@
+[project]
+name = "portfolio-rag-app"
+version = "0.1.0"
+description = "Resume -> Portfolio + RAG Chatbot (backend)"
+authors = [{name = "Your Name", email = "you@example.com"}]
+license = {text = "MIT"}
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.95.0",
+    "uvicorn[standard]>=0.21.0",
+    "sentence-transformers>=2.7.0",
+    "pdfminer.six",
+    "chromadb",
+    "python-dotenv",
+    "pydantic",
+    "requests",
+    "gunicorn",
+    "pydantic-ai>=1.0.6",
+    "docling>=2.52.0",
+    "google-cloud-storage>=3.4.0",
+    "transformers>=4.56.1",
+    "jose>=1.0.0",
+    "python-jose>=3.5.0",
+    "passlib>=1.7.4",
+    "google-generativeai>=0.8.5",
+    "dash>=3.2.0",
+    "dash-bootstrap-components>=2.0.4",
+]
+
+
